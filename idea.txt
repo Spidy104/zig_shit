@@ -1,4 +1,0 @@
-so here's the thing I am starting coding in zig and wanna build stuff in it, IDK zig honestly but I know the algorithms in hand and wanna say one thing I wanna build an highly efficient FFT from scratch with some wav file generation and plots if we can otherwise we can try for csv file
-also write a markdown file for zig specific rules or guidelines only to follow for this project
-and one more thing I value simplicity than overengineering a pile of nothing
-no comments and also make sure it is properly optimized
