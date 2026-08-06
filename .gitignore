@@ -1,0 +1,31 @@
+# Zig build output
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Generated demo output
+output.wav
+spectrum.csv
+spectrum.svg
+
+# Native build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.pdb
+
+# Editor and OS files
+.idea/
+.vscode/
+.zed/
+.DS_Store
+Thumbs.db
+
+# Local project notes
+PLAN.md
+ZIG_GUIDELINES.md
